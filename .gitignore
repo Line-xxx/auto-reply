@@ -1,0 +1,14 @@
+﻿.idea/
+.claude/
+.agents/
+docs/superpowers/
+__pycache__/
+*.pyc
+.env
+.env.*
+*.log
+python
+
+task3_auto_replies.json
+task3_eval_criteria.md
+task3_human_ref.json
