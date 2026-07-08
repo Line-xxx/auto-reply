@@ -373,7 +373,7 @@ customer_reply_eval/
 
 ### 评估指标对比
 
-![指标对比](outputs/metrics_comparison.png)
+![指标对比](运行结果截图/metrics_comparison.png)
 
 **说明**：
 - **蓝色**：Mock Judge（基于规则）
@@ -382,7 +382,7 @@ customer_reply_eval/
 
 ### 总体平均分对比
 
-![总分对比](outputs/overall_score_comparison.png)
+![总分对比](运行结果截图/overall_score_comparison.png)
 
 **说明**：
 - 图中标注了 A/B/C/D 等级分界线
@@ -391,7 +391,7 @@ customer_reply_eval/
 
 ### 等级分布对比
 
-![等级分布](outputs/grade_distribution.png)
+![等级分布](运行结果截图/grade_distribution.png)
 
 **说明**：
 - 横轴：A/B/C/D 等级
